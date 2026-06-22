@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Desiree 💖</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, purple, blue, red);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* corners behind text */
+.corner {
+    position: fixed;
+    font-size: 3em;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.top-left { top: 10px; left: 10px; }
+.top-right { top: 10px; right: 10px; }
+.bottom-left { bottom: 10px; left: 10px; }
+.bottom-right { bottom: 10px; right: 10px; }
+
+.container {
+    max-width: 800px;
+    padding: 30px;
+    background: rgba(0,0,0,0.40);
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+.poem {
+    white-space: pre-line;
+    font-size: 1.1em;
+    line-height: 1.6em;
+}
+
+/* play button */
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: white;
+    color: black;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8f8b7b7.mp3?filename=romantic-piano-ambient-110397.mp3" type="audio/mpeg">
+</audio>
+
+<!-- single emoji set per corner -->
+<div class="corner top-left">💖🌸</div>
+<div class="corner top-right">💖🌸</div>
+<div class="corner bottom-left">💖🌸</div>
+<div class="corner bottom-right">💖🌸</div>
+
+<div class="container">
+    <h1>For My Desiree 💖</h1>
+
+    <button onclick="document.getElementById('music').play()">
+        💖 Play Love Song
+    </button>
+
+    <div class="poem">
+My beautiful Desiree,
+
+Life feels brighter when you exist in it.
+Even through stress and struggle,
+I would never change a single moment if it meant I found you.
+
+You are beauty in every form,
+in your presence, your energy, your soul.
+
+Your smile stays in my mind longer than it should,
+and your voice feels like a place I never want to leave.
+
+I see your strength as a mother,
+the love you give so effortlessly,
+the way you carry everything even when it feels heavy.
+
+And I see your doubts too,
+the moments you question yourself.
+
+But I will always be there to remind you:
+you are more than enough,
+you are incredible,
+you are everything you think you’re not.
+
+Call me anytime,
+text me anytime,
+I am always here for you.
+
+You are my peace,
+my happiness,
+and the reason my heart feels alive.
+
+I love you endlessly,
+beyond distance,
+beyond time,
+beyond everything.
+    </div>
+</div>
+
+</body>
+</html>
